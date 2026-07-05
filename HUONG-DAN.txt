@@ -1,0 +1,12 @@
+HƯỚNG DẪN BẢN ĐƯỜNG CHẠY
+
+1. Mở file: to-tinh-duong-chay.html
+2. Giữ nguyên thư mục images và file trai-tim-scene.html bên cạnh file chính.
+3. Xe máy và nhân vật không bị thay đổi bởi hiệu ứng mới.
+4. Chỉ vạch đường và các vệt mặt đường chạy từ phải sang trái.
+
+CHỈNH TỐC ĐỘ
+- Mở file HTML và tìm:
+  --road-motion-speed: 0.82s;
+- Số nhỏ hơn = đường chạy nhanh hơn.
+- Số lớn hơn = đường chạy chậm hơn.
